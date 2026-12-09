@@ -1,6 +1,6 @@
 # Heartland Integrated Health System (HIHS)
 
-## Legacy Infusion Pump Modernization Assessment
+## Legacy Infusion Pump Modernization — Discovery and Change Management Portfolio
 
 This repository documents a fictional healthcare technology discovery and current-state assessment developed as a professional portfolio project in healthcare interoperability and technical project management.
 
@@ -25,9 +25,9 @@ The project uses a structured discovery and current-state assessment process to 
 - Evidence and validation needs
 - Decision-readiness considerations
 
-The project does **not** select, design, procure, or implement a modernization solution.
+Phase 1 does **not** select, design, procure, or implement a modernization solution. It establishes a documented current-state foundation to support responsible future planning and decision-making.
 
-The assessment establishes a documented current-state foundation to support responsible future planning and decision-making.
+A separate Phase 2 portfolio simulation is now being developed to demonstrate implementation planning and healthcare IT change-management coordination. Phase 2 does not retroactively change Phase 1's scope or claim that a production implementation has occurred.
 
 ---
 
@@ -70,7 +70,9 @@ This portfolio demonstrates how a Technical Project Manager can lead a focused h
 
 The assessment follows a structured engagement lifecycle:
 
-**Project Charter → Discovery Planning → Current-State Assessment → Stakeholder Analysis → Risk & Gap Assessment → Decision Readiness → Assessment Closeout**
+**Phase 1: Project Charter → Discovery Planning → Current-State Assessment → Stakeholder Analysis → Risk & Gap Assessment → Decision Readiness → Assessment Closeout**
+
+**Phase 2: Change Intake → Applicability Review → Impact Assessment → Change Request → Governance Review → Deployment Planning → Configuration Verification → Closure**
 
 ### Current-State Assessment Sequence
 
@@ -86,9 +88,9 @@ This progression demonstrates how a healthcare technology project can move from 
 
 ---
 
-## Discovery Boundary
+## Phase 1 Discovery Boundary
 
-This project is intentionally limited to the **current-state discovery and decision-readiness phase**.
+Phase 1 was intentionally limited to the **current-state discovery and decision-readiness phase**.
 
 The project does **not** include:
 
@@ -167,6 +169,14 @@ Summarizes the completed assessment, major findings, risks and gaps, decision-re
 
 ---
 
+## 07 — Implementation Planning and Change Management
+
+- [Phase 2 Overview](documents/07-Implementation-Planning/README.md)
+- [Change Control Plan](documents/07-Implementation-Planning/01-Change-Control-Plan.md)
+- [Change Impact Assessment — CHG-001](documents/07-Implementation-Planning/02-Change-Impact-Assessment-CHG-001.md)
+
+Phase 2 is a fictional, incremental learning simulation. The initial scenario concerns a simulated HI-200 software-update notice. Applicability, technical and clinical impact, approvals, testing, deployment, and verification remain subject to appropriate review; no real manufacturer notice or production change is represented.
+
 ## Data
 
 Supporting fictional assessment datasets include:
@@ -175,6 +185,7 @@ Supporting fictional assessment datasets include:
 - [Device Summary by Facility](data/heartland_device_facility_summary.csv)
 - [Device Summary by Model](data/heartland_device_model_summary.csv)
 - [Interface Inventory](data/heartland_interface_inventory.csv)
+- [Change Register](data/heartland_change_register.csv)
 
 These datasets support the device and interface assessment artifacts.
 
@@ -206,9 +217,11 @@ The diagram is an editable source artifact. GitHub may not render the `.drawio` 
 
 ## Project Status
 
-**Heartland Integrated Health System — Current-State Discovery and Decision-Readiness Assessment: COMPLETE**
+**Phase 1 — Current-State Discovery and Decision-Readiness Assessment: COMPLETE**
 
-The assessment has been completed within the defined portfolio scope.
+**Phase 2 — Implementation Planning and Change Management: IN PROGRESS (portfolio simulation)**
+
+Phase 1 has been completed within its defined portfolio scope. Phase 2 is being developed incrementally; its current artifacts are planning and preliminary assessment records, not evidence of approval or deployment.
 
 The project closes with a documented current-state baseline, assessment findings, stakeholder analysis, risks and gaps, decision-readiness determination, and closeout summary.
 
