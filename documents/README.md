@@ -30,9 +30,13 @@ Evaluates whether the current-state assessment provides sufficient information t
 
 Summarizes the completed assessment, major findings, limitations, decision-readiness determination, and transition considerations.
 
+### 07 — Implementation Planning and Change Management
+
+A separate Phase 2 portfolio simulation that develops change-control and implementation-coordination artifacts. The initial HI-200 software-update scenario is fictional. The phase includes preliminary applicability and impact review, change governance, deployment planning, and configuration verification as learning activities; no production change is implied.
+
 ## Assessment Boundary
 
-The Heartland assessment is limited to **current-state discovery and decision readiness**.
+Phase 1 is limited to **current-state discovery and decision readiness**. Phase 2 is a separate, incremental portfolio simulation and does not alter the Phase 1 scope or closeout.
 
 It does not constitute future-state solution design, procurement, implementation planning, production deployment, production configuration, or a modernization recommendation.
 
