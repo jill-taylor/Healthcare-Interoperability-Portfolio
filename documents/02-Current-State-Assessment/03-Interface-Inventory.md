@@ -58,7 +58,7 @@ The detailed interface inventory is maintained in the accompanying
 [`heartland_interface_inventory.csv`](../../data/heartland_interface_inventory.csv)
 dataset.
 
-The current-state baseline contains 12 representative interfaces and integration dependencies selected to illustrate the types of connections and dependencies requiring assessment.
+The current-state baseline contains 12 representative interfaces and integration dependencies selected to illustrate the types of connections and dependencies requiring assessment. Counts below are reconciled directly to the CSV Integration Status field; the Manual category is reported separately.
 
 | Category | Count |
 |---|---:|
